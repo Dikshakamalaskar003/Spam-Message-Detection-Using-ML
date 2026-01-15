@@ -1,58 +1,55 @@
+
 # Spam Message Detection Using Machine Learning
 
 ##  Project Overview
 This project implements a **Spam Message Detection System** using **Machine Learning** techniques in Python.  
-The main objective is to classify SMS messages as **Spam** or **Ham (Not Spam)**.
+The system classifies SMS messages as **Spam** or **Ham (Not Spam)** using text classification methods.
 
-This project is developed **purely for understanding Machine Learning and Neural Network fundamentals** and is suitable for **academic and learning purposes**.
+This project is developed **purely for learning and understanding Machine Learning fundamentals** and is intended for **academic use**.
 
 ---
 
 ##  Academic Context
-- **Student Level:** MSc (Computer Science / Data Science)
-- **Purpose:** Learning and understanding text classification using ML
-- **Focus:** Feature extraction, model training, and evaluation
+- **Degree:** MSc (Computer Science / Data Science)
+- **Project Type:** Academic / Learning Project
+- **Focus Area:** Machine Learning, Text Classification
 
 ---
 
 ##  Machine Learning Approach
-The project uses the following concepts:
+The following concepts are used in this project:
 
-- **Text Preprocessing**
-- **TF-IDF (Term Frequency–Inverse Document Frequency)**
-- **Logistic Regression Classifier**
-- **Train–Test Split**
-- **Model Evaluation Metrics**
+- Text preprocessing
+- TF-IDF (Term Frequency–Inverse Document Frequency)
+- Logistic Regression classifier
+- Train–Test split
+- Model evaluation metrics
 
 ---
 
-##  Dataset
-- **File:** `spam.csv`
-- **Source:** SMS Spam Collection Dataset
-- **Classes:**
+##  Dataset Information
+- **File Name:** `spam.csv`
+- **Type:** SMS message dataset
+- **Labels:**
   - `ham` → Not Spam
   - `spam` → Spam
 
 ---
 
-##  Technologies Used
+##  Technologies & Libraries Used
 - Python
 - Pandas
 - Scikit-learn
 
 ---
 
-##  Implementation Steps
+## 🛠️ Project Workflow
 1. Load and explore the dataset
-2. Convert text labels (ham/spam) into numeric form
-3. Transform text messages into numerical features using **TF-IDF**
-4. Split data into training and testing sets
+2. Convert text labels (ham/spam) into numerical values
+3. Transform text messages into numerical vectors using **TF-IDF**
+4. Split dataset into training and testing sets
 5. Train a **Logistic Regression** model
-6. Evaluate the model using:
-   - Accuracy
-   - Precision
-   - Recall
-   - F1-score
+6. Evaluate the model using accuracy and classification report
 
 ---
 
@@ -60,5 +57,5 @@ The project uses the following concepts:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/Spam-Message-Detection-Using-ML.git
+git clone https://github.com/Dikshakamalaskar003/Spam-Message-Detection-Using-ML.git
 cd Spam-Message-Detection-Using-ML
