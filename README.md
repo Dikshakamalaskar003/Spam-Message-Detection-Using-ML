@@ -43,7 +43,7 @@ The following concepts are used in this project:
 
 ---
 
-## 🛠️ Project Workflow
+##  Project Workflow
 1. Load and explore the dataset
 2. Convert text labels (ham/spam) into numerical values
 3. Transform text messages into numerical vectors using **TF-IDF**
